@@ -13,6 +13,9 @@ Two types of Export :
 // export default arr;
 
 // Named export
-export const arr1 = [2, 3, 4, 5, 6, 7];
+// export const arr1 = [2, 3, 4, 5, 6, 7];
+
+// Named + Default export :
+
 const user1 = "Shankes Rijal";
 export default user1;
